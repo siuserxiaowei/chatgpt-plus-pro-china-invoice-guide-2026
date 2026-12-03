@@ -1,3 +1,9 @@
+> **📦 本仓库已归档迁移（2026-12-03）**  
+> 本文档已统一合并至持续维护的主旗舰仓：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**（含最新国内数电普票/6%专票、企业对公与高校报销全流程）。  
+> **口径更正说明**：PayForGPT 为独立第三方服务（非 OpenAI 官方），目前仅支持**支付宝与人工/对公银行转账**（暂不支持微信付款）；ChatGPT 原号开通**不需要提供账号密码或验证码**，但开通环节需在官网 `/order` 订单页按指引提交有时效的一次性临时 `Session JSON`（系统不入库保存，开通后可在 ChatGPT「设置 → 安全」点击「退出所有设备」撤销旧会话，切勿发进客服聊天或公开群聊）。最新价格与规则请以 [payforgpt.com/price](https://payforgpt.com/price) 为准。
+
+---
+
 # 2026 ChatGPT Plus / Pro (5x·20x) / Codex 排障百科、防封自检与国内增值税发票报销指南（中英双语版）
 
 > **Language / 语言切换**：[**中文版 (README.md)**](./README.md) | [**English Edition (README_EN.md)**](./README_EN.md)
