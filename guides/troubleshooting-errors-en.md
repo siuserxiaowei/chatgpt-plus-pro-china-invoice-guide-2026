@@ -37,5 +37,5 @@ This companion guide provides quick engineering triage playbooks for developers 
 ## 4. China Corporate Procurement & Reimbursement Checklist
 
 1. **1–4 Seats (Individual / Small Team)**: `Plus` ¥160/mo, `5x` ¥849/mo, `20x` ¥1,499/mo — includes **0%-markup China digital VAT ordinary invoice** issued the same day.
-2. **5+ Seats (`20x` Team Batch)**: **¥1,520/seat/mo** including a **6% China VAT special invoice** (`~¥1,433.96/seat` net cost after input-VAT deduction for general taxpayers), corporate bank wire, and same-day PDF/e-signed procurement contract.
+2. **5+ Seats (`20x` Team Batch)**: **¥1,520/seat/mo** including a **3% China VAT special invoice** (`~¥1,475.73/seat` net cost after input-VAT deduction for general taxpayers), corporate bank wire, and same-day PDF/e-signed procurement contract.
 3. Generate your internal finance approval brief with **[Invoice Reimbursement Check](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=guide_en&utm_campaign=china-invoice-guide-2026)** and calculate multi-seat budgets on the **[Enterprise Procurement Calculator](https://payforgpt.com/qiye-caigou#procurement-calculator)**.

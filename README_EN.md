@@ -21,7 +21,7 @@
 | **05** | `Why pasting api/auth/session JSON to automated sites risks account takeover` | [Section 5](#5-why-pasting-apiauthsession-json-to-automated-sites-risks-account-takeover) | [Zero-Token Safety Boundary](https://payforgpt.com/ai-subscriptions/chatgpt-session-token-passwordless-safety-check?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) |
 | **06** | `Outlook / Hotmail batch email risk pre-check` | [Section 6](#6-outlook--hotmail-batch-email-risk-pre-check) | [30s Account Precheck Tool](https://payforgpt.com/tools/account-precheck?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) |
 | **07** | `Codex CLI 5x (Pro 100) vs 20x (Pro 200) quota & rate limit troubleshooting` | [Section 7](#7-codex-cli-5x-pro-100-vs-20x-pro-200-quota--rate-limit-troubleshooting) | [Codex Quota & Reset Guide](https://payforgpt.com/ai-subscriptions/codex-usage-limit-reset-plus-pro-guide?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) |
-| **08** | `China 0%-markup digital VAT ordinary invoice vs 6% special VAT invoice for 5+ seats` | [Section 8](#8-china-0-markup-digital-vat-ordinary-invoice-vs-6-special-vat-invoice-for-5-seats) | [Reimbursement Spec Generator](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) · [Cost Calculator](https://payforgpt.com/qiye-caigou#procurement-calculator) |
+| **08** | `China 0%-markup digital VAT ordinary invoice vs 3% special VAT invoice for 5+ seats` | [Section 8](#8-china-0-markup-digital-vat-ordinary-invoice-vs-6-special-vat-invoice-for-5-seats) | [Reimbursement Spec Generator](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) · [Cost Calculator](https://payforgpt.com/qiye-caigou#procurement-calculator) |
 | **09** | `Account deactivated` & Multi-Device / Shared Seat Abuse Prevention | [Section 9](#9-account-deactivated--multi-device-shared-seat-abuse-prevention) | [Free Client-Side Utilities](https://payforgpt.com/tools?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) |
 | **10** | `QQ / 163` Email Login Mismatch & Codex Phone Verification | [Section 10](#10-qq--163-email-login-mismatch--codex-phone-verification) | [Email & Auth Precheck](https://payforgpt.com/tools/account-precheck?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) |
 | **11** | Subscription Cancellation, Plan Upgrade Rules & VAT Invoice Red-Flush | [Section 11](#11-subscription-cancellation-plan-upgrade-rules--vat-invoice-red-flush) | [Enterprise Procurement](https://payforgpt.com/qiye-caigou?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) |
@@ -40,7 +40,7 @@ When checking out on `chatgpt.com`, Stripe frequently blocks mainland China card
 
 ### Practical Resolution
 - Stop retrying flagged virtual BINs; review the step-by-step diagnostics on [Card Declined Help](https://payforgpt.com/help/card-declined?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026).
-- If you do not hold a compliant overseas physical card, you can review plans on [PayForGPT Live Pricing](https://payforgpt.com/price?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) or the [English Overview](https://payforgpt.com/en?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) (`Plus` ¥160 / `5x` ¥849 / `20x` ¥1,499), pay via **Alipay** or **corporate bank transfer**, and complete 1-on-1 passwordless activation onto your own account via official WeChat `siuserxiaowei`.
+- If you do not hold a compliant overseas physical card, you can review plans on [PayForGPT Live Pricing](https://payforgpt.com/price?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) or the [English Overview](https://payforgpt.com/en?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) (`Plus` ¥160 / `5x` ¥849 / `20x` ¥1,499), pay via **Alipay** or **corporate bank transfer**, and complete 1-on-1 passwordless activation onto your own account via official WeChat `TokenBuddy`.
 
 ---
 
@@ -113,20 +113,20 @@ Engineers using `codex` CLI often assume terminal tasks have a separate quota fr
 | :--- | :--- | :--- | :--- | :--- |
 | **ChatGPT Plus** | ~$20 / mo | **ChatGPT Plus** | **¥160 / mo** | Light Q&A, doc drafting, single-file script edits |
 | **ChatGPT Pro 100** | $100 / mo | **ChatGPT 5x** | **¥849 / mo** | Full-time developers running 5–12 daily Codex CLI tasks & single-repo refactors |
-| **ChatGPT Pro 200** | $200 / mo | **ChatGPT 20x** | **¥1,499 / mo** (`5+` seats: **¥1,520/seat** incl. 6% Special VAT) | Heavy parallel `git worktree` Codex agents & multi-repo architecture migrations |
+| **ChatGPT Pro 200** | $200 / mo | **ChatGPT 20x** | **¥1,499 / mo** (`5+` seats: **¥1,520/seat** incl. 3% Special VAT) | Heavy parallel `git worktree` Codex agents & multi-repo architecture migrations |
 
 > **SKU Naming Clarification**: `5x` and `20x` are PayForGPT's catalog product names aligned to the `$100` (`Pro 100`) and `$200` (`Pro 200`) subscription tiers; they do not represent a fixed compute-multiplier guarantee. PayForGPT does not sell `Pro 500`, `Go`, `Team/Business`, or `Credits`. See [Codex Quota & Reset Guide](https://payforgpt.com/ai-subscriptions/codex-usage-limit-reset-plus-pro-guide?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026) and [Codex Selection Deep-Dive](./guides/codex-pro-100-200-selection.md).
 
 ---
 
-## 8. China 0%-markup digital VAT ordinary invoice vs 6% special VAT invoice for 5+ seats
+## 8. China 0%-markup digital VAT ordinary invoice vs 3% special VAT invoice for 5+ seats
 
 Mainland China corporate finance departments and university research offices reject overseas English Stripe PDFs for four structural reasons: **(1)** no China Tax Bureau seal or 20-digit e-VAT number, **(2)** cannot pass national VAT verification portals or OA OCR checks, **(3)** zero input-VAT credit for general taxpayers, and **(4)** missing RMB corporate/Alipay payment trail.
 
 | Procurement Scale | China VAT Invoice Type | RMB Tax-Included Pricing | Payment & Contracting |
 | :--- | :--- | :--- | :--- |
-| **Individual / 1–4 Seats** | **China Digital VAT Ordinary Invoice (数电普票)** | `Plus` **¥160** · `5x` **¥849** · `20x` **¥1,499** — **0% tax markup, same-day issuance** (retail special VAT requires extra tax confirmation) | Alipay or corporate bank wire → 1-on-1 passwordless activation via WeChat `siuserxiaowei` |
-| **Enterprise R&D Teams (`20x`, 5+ Seats)** | **6% China VAT Special Invoice (增值税专用发票)** | **¥1,520 / seat / mo** (**6% VAT included**; after ¥86.04 input-VAT credit, effective net cost is **~¥1,433.96 / seat**) | **Corporate bank-to-bank wire**, **same-day e-signed or stamped PDF contract**, 1-on-1 activation onto each member's own account |
+| **Individual / 1–4 Seats** | **China Digital VAT Ordinary Invoice (数电普票)** | `Plus` **¥160** · `5x` **¥849** · `20x` **¥1,499** — **0% tax markup, same-day issuance** (retail special VAT requires extra tax confirmation) | Alipay or corporate bank wire → 1-on-1 passwordless activation via WeChat `TokenBuddy` |
+| **Enterprise R&D Teams (`20x`, 5+ Seats)** | **3% China VAT Special Invoice (增值税专用发票)** | **¥1,520 / seat / mo** (**3% VAT included**; after ¥44.27 input-VAT credit, effective net cost is **~¥1,475.73 / seat**) | **Corporate bank-to-bank wire**, **same-day e-signed or stamped PDF contract**, 1-on-1 activation onto each member's own account |
 
 - Generate a finance-ready approval memo locally via the **[Invoice & Reimbursement Spec Generator](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026)**;
 - Estimate multi-seat corporate totals at the **[Enterprise Procurement & Cost Calculator](https://payforgpt.com/qiye-caigou#procurement-calculator)** ([Enterprise Page](https://payforgpt.com/qiye-caigou?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026)).
@@ -160,7 +160,7 @@ Mainland China corporate finance departments and university research offices rej
 
 Verify these operational facts before transacting:
 
-1. **Payment & Official Contact**: PayForGPT accepts **Alipay** and **manual/corporate bank transfer** (**WeChat Pay is not supported**). Official WeChat **`siuserxiaowei`** is strictly for post-payment 1-on-1 passwordless activation and invoicing support—staff will **never initiate friend requests** and corporate bank details are only shared inside verified WeChat chat.
+1. **Payment & Official Contact**: PayForGPT accepts **Alipay** and **manual/corporate bank transfer** (**WeChat Pay is not supported**). Official WeChat **`TokenBuddy`** is strictly for post-payment 1-on-1 passwordless activation and invoicing support—staff will **never initiate friend requests** and corporate bank details are only shared inside verified WeChat chat.
 2. **Identity & Order Lookup**: Verify official support channels at **[PayForGPT Verify](https://payforgpt.com/verify?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026)** and track orders at **[Order Lookup](https://payforgpt.com/order?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026)** (never share your lookup password with anyone).
 3. **Transparent 30-Day SLA ([Full Refund Terms](https://payforgpt.com/refund?utm_source=github&utm_medium=readme_en&utm_campaign=china-invoice-guide-2026))**:
    - **Activation failure**: 100% full refund.

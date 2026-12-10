@@ -1,5 +1,5 @@
 > **📦 本仓库已归档迁移（2026-12-03）**  
-> 本文档已统一合并至持续维护的主旗舰仓：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**（含最新国内数电普票/6%专票、企业对公与高校报销全流程）。  
+> 本文档已统一合并至持续维护的主旗舰仓：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**（含最新国内数电普票/3%专票、企业对公与高校报销全流程）。  
 > **口径更正说明**：PayForGPT 为独立第三方服务（非 OpenAI 官方），目前仅支持**支付宝与人工/对公银行转账**（暂不支持微信付款）；ChatGPT 原号开通**不需要提供账号密码或验证码**，但开通环节需在官网 `/order` 订单页按指引提交有时效的一次性临时 `Session JSON`（系统不入库保存，开通后可在 ChatGPT「设置 → 安全」点击「退出所有设备」撤销旧会话，切勿发进客服聊天或公开群聊）。最新价格与规则请以 [payforgpt.com/price](https://payforgpt.com/price) 为准。
 
 ---
@@ -27,7 +27,7 @@
 | **05** | `Why pasting api/auth/session JSON to automated sites risks account takeover` | [跳转第 5 节](#5-why-pasting-apiauthsession-json-to-automated-sites-risks-account-takeover会话凭证安全红线) | [Session 免密安全边界](https://payforgpt.com/ai-subscriptions/chatgpt-session-token-passwordless-safety-check?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) |
 | **06** | `Outlook / Hotmail batch email risk pre-check` | [跳转第 6 节](#6-outlook--hotmail-batch-email-risk-pre-check批量接码邮箱风控自检) | [30 秒账号风控自检器](https://payforgpt.com/tools/account-precheck?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) |
 | **07** | `Codex CLI 5x (Pro 100) vs 20x (Pro 200) quota & rate limit troubleshooting` | [跳转第 7 节](#7-codex-cli-5x-pro-100-vs-20x-pro-200-quota--rate-limit-troubleshooting限流与选型) | [Codex 配额与重置指南](https://payforgpt.com/ai-subscriptions/codex-usage-limit-reset-plus-pro-guide?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) |
-| **08** | `China 0%-markup digital VAT ordinary invoice vs 6% special VAT invoice for 5+ seats` | [跳转第 8 节](#8-china-0-markup-digital-vat-ordinary-invoice-vs-6-special-vat-invoice-for-5-seats国内普票与专票) | [报销合规自查器](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) · [预算试算台](https://payforgpt.com/qiye-caigou#procurement-calculator) |
+| **08** | `China 0%-markup digital VAT ordinary invoice vs 3% special VAT invoice for 5+ seats` | [跳转第 8 节](#8-china-0-markup-digital-vat-ordinary-invoice-vs-6-special-vat-invoice-for-5-seats国内普票与专票) | [报销合规自查器](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) · [预算试算台](https://payforgpt.com/qiye-caigou#procurement-calculator) |
 | **09** | `Account deactivated` 与多人共用防封红线 | [跳转第 9 节](#9-account-deactivated-与多人共用账号防封边界) | [免费本地工具合集](https://payforgpt.com/tools?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) |
 | **10** | `QQ / 163` 邮箱串号登录与 Codex 手机验证排查 | [跳转第 10 节](#10-qq--163-邮箱串号登录与-codex-手机验证排查) | [邮箱与登录方式核对](https://payforgpt.com/tools/account-precheck?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) |
 | **11** | 取消自动续费、`Plus → Pro` 升档规则与已开发票红冲 | [跳转第 11 节](#11-取消自动续费升档覆盖规则与已开发票红冲流程) | [企业集采与合同说明](https://payforgpt.com/qiye-caigou?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) |
@@ -46,7 +46,7 @@
 
 ### 可执行替代方案
 - 若你没有合规海外实体银行卡，**切勿反复用高危卡段重试**，可先查看 [Card Declined 逐项排查页](https://payforgpt.com/help/card-declined?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)。
-- 需要免去境外绑卡步骤时，可在 [PayForGPT 实时价格页](https://payforgpt.com/price?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) 选择对应档位（`Plus` ¥160 / `5x` ¥849 / `20x` ¥1,499），通过**支付宝**或**对公银行转账**下单，付款后加唯一官方微信 `siuserxiaowei` 一对一免密协助开通至本人独立账号。
+- 需要免去境外绑卡步骤时，可在 [PayForGPT 实时价格页](https://payforgpt.com/price?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) 选择对应档位（`Plus` ¥160 / `5x` ¥849 / `20x` ¥1,499），通过**支付宝**或**对公银行转账**下单，付款后加唯一官方微信 `TokenBuddy` 一对一免密协助开通至本人独立账号。
 
 ---
 
@@ -56,7 +56,7 @@
 
 1. **核对登录方式是否串号**：确认当前浏览器使用的是「邮箱 + 密码」登录，还是「Continue with Google / Apple / Microsoft」快捷登录——即便邮箱字符相同，若你曾用两种认证方式建过独立账号或组织切换，很容易看错账户。
 2. **强制登出并清缓存重登**：点击左下角头像 → `Log out` → 关闭所有 `chatgpt.com` 标签页后重新打开并登录；iOS / Android App 请彻底划掉后台进程重进，并在订阅设置页尝试点击 `Restore purchases`。
-3. **核对订单进度**：若等待 10–15 分钟重登后仍未刷新，先对照 [已付款仍显示 Free 恢复指南](https://payforgpt.com/help/chatgpt-paid-still-free-restore?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)，或凭下单邮箱与查单密码前往 [PayForGPT 订单查询页](https://payforgpt.com/order?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) 核验履约状态后联系 `siuserxiaowei` 人工排查。
+3. **核对订单进度**：若等待 10–15 分钟重登后仍未刷新，先对照 [已付款仍显示 Free 恢复指南](https://payforgpt.com/help/chatgpt-paid-still-free-restore?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)，或凭下单邮箱与查单密码前往 [PayForGPT 订单查询页](https://payforgpt.com/order?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026) 核验履约状态后联系 `TokenBuddy` 人工排查。
 
 ---
 
@@ -119,20 +119,20 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **ChatGPT Plus** | ~$20 / 月 | **ChatGPT Plus** | **¥160 / 月** | 轻度问答、单文件脚本与偶尔代码辅助 |
 | **ChatGPT Pro 100** | $100 / 月 | **ChatGPT 5x** | **¥849 / 月** | 全职前后端/全栈主力：每天 5–12 个 Codex CLI 任务、单仓重构 |
-| **ChatGPT Pro 200** | $200 / 月 | **ChatGPT 20x** | **¥1,499 / 月**（5 席+ **¥1,520/席**含 6% 专票） | 重度并发架构师：多仓库 Worktree 并行 Codex Agent 与长时推理 |
+| **ChatGPT Pro 200** | $200 / 月 | **ChatGPT 20x** | **¥1,499 / 月**（5 席+ **¥1,520/席**含 3% 专票） | 重度并发架构师：多仓库 Worktree 并行 Codex Agent 与长时推理 |
 
 > **名词口径说明**：`5x` 与 `20x` 为 PayForGPT 沿用的商家商品规格名称（分别对应承接 $100 Pro 100 与 $200 Pro 200 高阶需求），不代表固定不变的算力倍数承诺；PayForGPT 不销售 Pro 500、Go 档、Team/Business 工作区或 Credits。详细工作流对比与省额度技巧见 [Codex 选型测算分册](./guides/codex-pro-100-200-selection.md) 及 [Codex 配额与重置排查指南](https://payforgpt.com/ai-subscriptions/codex-usage-limit-reset-plus-pro-guide?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)。
 
 ---
 
-## 8. China 0%-markup digital VAT ordinary invoice vs 6% special VAT invoice for 5+ seats（国内普票与专票）
+## 8. China 0%-markup digital VAT ordinary invoice vs 3% special VAT invoice for 5+ seats（国内普票与专票）
 
 国内公司财务与高校科研经费退回海外英文 PDF Receipt 的四大原因：**① 无国家税务总局监制章与 20 位数电票号；② 无法在增值税查验平台验真；③ 一般纳税人无法抵扣进项税；④ 非本人外币公务卡付款缺少人民币合规闭环**。
 
 | 采购规模 | 开具发票类型 | 含税价格与税点政策 | 付款与签约方式 |
 | :--- | :--- | :--- | :--- |
-| **个人报销 / 1–4 席小团队** | **国内增值税电子普通发票（数电普票）** | `Plus` **¥160** / `5x` **¥849** / `20x` **¥1,499**，**按商品现价 0% 加点直开，当天开出**（零售单如需专票需另加税点，请加微信确认） | 支付宝或对公转账 → 加官方微信 `siuserxiaowei` 一对一免密开通 |
-| **企业研发团队批量集采（`20x` 5 席起）** | **国内 6% 增值税专用发票（数电专票）** | **¥1,520 / 席 / 月**（**已含 6% 专票税费**；一般纳税人抵扣 ¥86.04 进项税后，**税后净成本约 ¥1,433.96 / 席**） | 支持**公对公银行转账**、**当天完成电子签或盖章 PDF 采购合同**，按成员名单各自独立账号开通 |
+| **个人报销 / 1–4 席小团队** | **国内增值税电子普通发票（数电普票）** | `Plus` **¥160** / `5x` **¥849** / `20x` **¥1,499**，**按商品现价 0% 加点直开，当天开出**（零售单如需专票需另加税点，请加微信确认） | 支付宝或对公转账 → 加官方微信 `TokenBuddy` 一对一免密开通 |
+| **企业研发团队批量集采（`20x` 5 席起）** | **国内 3% 增值税专用发票（数电专票）** | **¥1,520 / 席 / 月**（**已含 3% 专票税费**；一般纳税人抵扣 ¥44.27 进项税后，**税后净成本约 ¥1,475.73 / 席**） | 支持**公对公银行转账**、**当天完成电子签或盖章 PDF 采购合同**，按成员名单各自独立账号开通 |
 
 - 开票前 10 秒先用 **[报销开票合规自查与预算单生成器](https://payforgpt.com/tools/invoice-reimbursement-check?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)** 生成发给财务审批的规范说明；
 - 需要多席位预算核算或提交企业采购单，请前往 **[企业采购与预算试算台](https://payforgpt.com/qiye-caigou#procurement-calculator)**（完整入口：[PayForGPT 企业采购页](https://payforgpt.com/qiye-caigou?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)），并阅读分册 [《企业与高校实验室国内增值税发票报销完全指南》](./guides/domestic-vat-invoice-reimbursement.md)。
@@ -166,7 +166,7 @@
 
 为了杜绝假冒客服与虚假承诺，办理前请逐条核对以下硬事实：
 
-1. **支付与联系通道**：PayForGPT 仅支持官网收银台**支付宝**（跳转第三方支付宝收银页属正常流程）与**人工/对公银行转账**；**微信目前不能付款**，唯一官方微信号 **`siuserxiaowei`** 仅用于付款后一对一免密协助开通与开票对接（**不会主动加你好友**，对公银行账户仅在核验后的官方微信内提供）。
+1. **支付与联系通道**：PayForGPT 仅支持官网收银台**支付宝**（跳转第三方支付宝收银页属正常流程）与**人工/对公银行转账**；**微信目前不能付款**，唯一官方微信号 **`TokenBuddy`** 仅用于付款后一对一免密协助开通与开票对接（**不会主动加你好友**，对公银行账户仅在核验后的官方微信内提供）。
 2. **身份核验与查单**：添加微信或大额打款前先访问 **[PayForGPT 品牌与客服身份核验页](https://payforgpt.com/verify?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)**；订单进度凭下单邮箱 + 查单密码在 **[订单查询页](https://payforgpt.com/order?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)** 自查（**切勿把查单密码发给任何人**）。
 3. **真实售后与退款边界（[完整退款条款](https://payforgpt.com/refund?utm_source=github&utm_medium=readme&utm_campaign=china-invoice-guide-2026)）**：
    - 充值失败 / 未开通：**全额退款**；
